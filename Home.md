@@ -1,1 +1,3 @@
-Welcome to the doodads wiki!
+## Welcome to Doo.ui.org Wiki
+### Doodads (wigets) for rapid UI development
+
