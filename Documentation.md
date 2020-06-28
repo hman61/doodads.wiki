@@ -24,7 +24,7 @@
 ## Define Template
     <template id="t1">
         <section>
-            <h3 data-src="this.data" data-set="greeting">Hello {{say}}!</h3>
+            <h3 bind="greeting">Hello {{say}}!</h3>
         </section>
     </template>
 
@@ -34,7 +34,7 @@
  `<doo-hello template="#t1"></doo-hello>`
 
 ## <doo-bind></doo-bind>
-To declare global data sets for your app simply just create the following html structure
+To declare global data sets for your application simply just create the following html structure
  `<doo-bind>`
 
  `    <data name="cars" data-fetch="http://myjson.com/cars.json" />`
@@ -43,8 +43,13 @@ To declare global data sets for your app simply just create the following html s
 
  `</doo-bind>`
 
-## Generic Web Component, leveraging doodads templates
+## Generic Web Component doo-ui, leveraging doodads templates
  `<doo-ui
+    bind="cars"
+    template="/doodads/grid/grid.html"
+    data-map="Doo.reflect"
+    flex="2|1|:1"
+  ></doo-ui>
 
 
 ## TODO
