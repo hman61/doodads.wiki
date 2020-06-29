@@ -1,5 +1,3 @@
-## Documentation
-
 ### Getting Started
 - Hello World
 [CodePen](https://codepen.io/hman61/pen/VwwJQrG)
