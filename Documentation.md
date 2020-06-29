@@ -3,7 +3,7 @@
 ### Getting Started
 - Hello World
 [CodePen](https://codepen.io/hman61/pen/VwwJQrG)
-- Doodads
+- Simple Table Example
 [CodePen](https://codepen.io/hman61/pen/VwwJQrG)
 
 ## Define Component Class
@@ -29,12 +29,14 @@
     <doo-[class] template="[template pointer]"></doo-[class]>
     <doo-hello template="#t1"></doo-hello>
 
-## doo-bind - Element
-- The doo-bind element declares global data sets for your application
-- It will be automatically reactive for all components that are binding by name.
+## doo-bind - data element
+- The doo-bind element is used to declare global data sets for your application
+- All components that bind to the name in the data element will automatically be reactive
 
+## How to use doo-bind and doo-ui
+- doo-ui is a generic web component that can be effectivly used in conjunction with a generic doodad template
 
-## How to use doo-bind with the built-in generic doo-ui web component in conjunction with a generic template (doodad)
+## Data binding - Example
     <doo-bind>
         <data name="cars" data-fetch="http://myjson.com/cars.json" />
         <data name="sample" data-fetch="http://myjson.com/cars.json" />
@@ -70,5 +72,5 @@ Coming soon, documention of the following Doo features & syntax
 - SPA example
 - "1..4" range attribute
 - Doo.reflect How to leverage reflection
-- Calling nteify remote data store 
+- Calling netlify remote data store functions
 
