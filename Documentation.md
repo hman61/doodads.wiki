@@ -4,7 +4,7 @@
 - Hello World
 [CodePen](https://codepen.io/hman61/pen/VwwJQrG)
 - Simple Table Example
-[CodePen](https://codepen.io/hman61/pen/VwwJQrG)
+[CodePen](https://codepen.io/hman61/pen/zYrEKRw)
 
 ## Define Component Class
     Doo.define(
