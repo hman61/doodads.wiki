@@ -4,7 +4,7 @@
 - Hello World
 [CodePen](https://codepen.io/hman61/pen/VwwJQrG)
 - Doodads
-[CodePen](https://codepen.io/hman61/pen/VwwJQrG)
+[CodePen](https://codepen.io/hman61/pen/zYrEKRw)
 
 ## Component Class
         Doo.define(
