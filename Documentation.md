@@ -6,7 +6,7 @@
 - Doodads
 [CodePen](https://codepen.io/hman61/pen/VwwJQrG)
 
-## Define Component Class
+## Component Class
         Doo.define(
             class Hello extends Doo {
                 constructor() {
@@ -29,19 +29,16 @@
     </template>
 
 ## Web Component
-`<doo-[class] template="[template pointer]"></doo-[class]>`
+ <doo-[class] template="[template pointer]"></doo-[class]>
 
-`<doo-hello template="#t1"></doo-hello>`
+ <doo-hello template="#t1"></doo-hello>
 
-## <doo-bind></doo-bind>
+## doo-bind
 To declare global data sets for your application simply just create the following html structure
-` <doo-bind>`
-
-      `<data name="cars" data-fetch="http://myjson.com/cars.json" />`
-
-      `<data name="sample" data-fetch="http://myjson.com/cars.json" />`
-
- `</doo-bind>`
+    `<doo-bind>`
+       `<data name="cars" data-fetch="http://myjson.com/cars.json" />`
+       `<data name="sample" data-fetch="http://myjson.com/cars.json" />`
+    `</doo-bind>`
 
 ## Generic Web Component doo-ui, leveraging doodads templates
 ` <doo-ui`
