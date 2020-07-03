@@ -36,11 +36,11 @@
 # doo-ui - built in web component
 - doo-ui is a generic web component that can be effectivly used in conjunction with a generic doodad template without having to define custom doo-* components
 
-## doo-bind - data element
+### doo-bind - data element
 - The doo-bind element is used to declare global data sets for your application
 - All components that bind to the name will automatically be reactive and refresh when the data changes
 
-## doodads - generic templates
+### doodads - generic templates
 * The doo.ui framwork ships with several generic template
   * bar
   * circle
@@ -82,7 +82,7 @@
     
 
 
-# TODO
+# TODOO
 Documention of the following Doo features & syntax coming soon ...
 - data-fetch , http, json, js, var, const, window or inline "|" delimited array
 - computed functions
