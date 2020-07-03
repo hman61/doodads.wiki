@@ -1,6 +1,9 @@
-## Documentation
+# Install
+- git clone https://github.com/hman61/doodads.git
+- npm install
+- npm start
 
-### Getting Started
+# Getting Started
 - Hello World
 [CodePen](https://codepen.io/hman61/pen/VwwJQrG)
 - Simple Table Example
@@ -29,14 +32,24 @@
     <doo-[class] template="[template pointer]"></doo-[class]>
     <doo-hello template="#t1"></doo-hello>
 
+
+# doo-ui - built in web component
+- doo-ui is a generic web component that can be effectivly used in conjunction with a generic doodad template without having to define custom doo-* components
+
 ## doo-bind - data element
 - The doo-bind element is used to declare global data sets for your application
-- All components that bind to the name in the data element will automatically be reactive
+- All components that bind to the name will automatically be reactive and refresh when the data changes
 
-## How to use doo-bind and doo-ui
-- doo-ui is a generic web component that can be effectivly used in conjunction with a generic doodad template
-
-## Data binding - Example
+## doodads - generic templates
+- The doo.ui framwork ships with several generic template
+ - bar
+ - circle
+ - grid
+ - nav
+ - table
+- data-map="field1|field2|field**n**.." 
+ - the fields in the template are then referenced by {$1},($2}{$n}
+#### Example
     <doo-bind>
         <data name="cars" data-fetch="http://myjson.com/cars.json" />
         <data name="sample" data-fetch="http://myjson.com/cars.json" />
@@ -48,10 +61,29 @@
         flex="1|1|1"
     </doo-ui>
 
-## TODO
-Coming soon, documention of the following Doo features & syntax
-- install
-- context="shadow|document"
+
+# doo-* component attributes
+ - **bind**="myDataSetName"
+  - references to a named dataset
+   - declared by components data object
+   - declared by name in a data element of doo-bind element
+   - declared as a const, let or var
+ - **template**="./mygrid.html"
+    - template file within your project
+    - "#myTemplate" uning a template element that exists in the page and with the id attribute <template id="myTemplate" ....
+#### optional attributes
+ - **context**="shadow|document" 
+  - defaults to shadow
+  - The resulting renderered component is eiher encapsulted in a shadow document fragment or in the dom document.
+ - **data-src**="http | doo-bind/data | const | let | var" 
+  - makes it local to the component instance. If the reference is to a global doo-bind, the data set is cloned and any add or deletes will not mutate the global instance.
+  - The data-src can also be a simple "**|**" delimite array or json string
+   - ex: data-src="Home|About|Download"
+    
+
+
+# TODO
+Documention of the following Doo features & syntax coming soon ...
 - data-fetch , http, json, js, var, const, window or inline "|" delimited array
 - computed functions
 - template pre-processing
