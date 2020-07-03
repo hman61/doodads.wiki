@@ -41,14 +41,12 @@
 - All components that bind to the name will automatically be reactive and refresh when the data changes
 
 ## doodads - generic templates
-- The doo.ui framwork ships with several generic template
- - bar
- - circle
- - grid
- - nav
- - table
-- data-map="field1|field2|field**n**.." 
- - the fields in the template are then referenced by {$1},($2}{$n}
+* The doo.ui framwork ships with several generic template
+  * bar
+  * circle
+  * grid
+  * nav
+  * table
 #### Example
     <doo-bind>
         <data name="cars" data-fetch="http://myjson.com/cars.json" />
@@ -63,22 +61,24 @@
 
 
 # doo-* component attributes
- - **bind**="myDataSetName"
-  - references to a named dataset
-   - declared by components data object
-   - declared by name in a data element of doo-bind element
-   - declared as a const, let or var
- - **template**="./mygrid.html"
+#### required attributes
+* **bind**="myDataSetName"
+    * references to a named dataset
+    * declared by components data object
+    * declared by name in a data element of doo-bind element
+    * declared as a const, let or var
+* **template**="./mygrid.html"
     - template file within your project
-    - "#myTemplate" uning a template element that exists in the page and with the id attribute <template id="myTemplate" ....
+    - "#myTemplate" uning a template element that exists in the page and with the id attribute &lt;template id="**myTemplate**" ....
 #### optional attributes
- - **context**="shadow|document" 
-  - defaults to shadow
-  - The resulting renderered component is eiher encapsulted in a shadow document fragment or in the dom document.
- - **data-src**="http | doo-bind/data | const | let | var" 
-  - makes it local to the component instance. If the reference is to a global doo-bind, the data set is cloned and any add or deletes will not mutate the global instance.
-  - The data-src can also be a simple "**|**" delimite array or json string
-   - ex: data-src="Home|About|Download"
+* **context**="shadow|document" 
+    * defaults to shadow
+    * The resulting renderered component is eiher encapsulted in a shadow document fragment or in the dom document.
+* **data-src**="http | doo-bind/data | const | let | var" 
+    * local to the component instance. If the reference is to a global doo-bind, the data set is cloned and any add or deletes will not mutate the global instance.
+    * The data-src can also be a simple "**|**" delimite array or json string (ex: data-src="Home|About|Download")
+* **data-map**="field1|field2|field**n**.." 
+    * the fields in the template are then referenced by ${1},${2}${**n**}
     
 
 
