@@ -71,7 +71,7 @@
     - template file within your project
     - "#myTemplate" uning a template element that exists in the page and with the id attribute &lt;template id="**myTemplate**" ....
 #### optional attributes
-* **context**="shadow|document" 
+8* **context**="shadow|document" 
     * defaults to shadow
     * The resulting renderered component is eiher encapsulted in a shadow document fragment or in the dom document.
 * **data-src**="http | doo-bind/data | const | let | var" 
@@ -80,6 +80,71 @@
 * **data-map**="field1|field2|field**n**.." 
     * the fields in the template are then referenced by ${1},${2}${**n**}
     
+* Computed Functions
+The Doo class has several static built in function that can be executed during rendering time. The argument is a DataItem object and it has the following properties
+ 
+#### String function 
+* toUpperCase()
+* toLowerCase()
+* substring(start, length)
+* lorem()
+* nbsp()
+
+#### Aggregated function
+* length()
+* found()
+* count()
+* pluralize()
+* i()
+* n()
+* row()
+* ts()
+* zeroOne()
+
+The render passes a DataItem Object that includes:
+* item
+* i
+* dataset reference
+* [arg1,arg2,arg3] optional
+ 
+#### Example how to use  in a template
+  
+
+
+Completed list and interactive sample coming soon ...
+
+#### User Defined Computed Functions
+You can implement your own methods in our defined component class.
+Computed functions need to be devlared static. 
+
+#### Syntax
+    <template id="t1">
+        <section>
+            <ul bind="sample" >
+                <li> {{ row() }} | {{  getName() }}</li>
+            </ul>
+        </section>  
+    </template> 
+
+#### User Defiend static computed function ex.
+    Doo.define(
+        class Funcsample extends Doo {
+            constructor() {
+                super()
+                this.data = {
+                    'sample':[
+                        {first: 'Kimberly', last: 'Doe'}, 
+                        {first: 'Robert', last: 'Smith'}
+                    ]	
+                }
+            }
+        
+            static getName(args) {
+                return args.item.last +  ", "  + args.item.first
+            }
+        } 
+    ) 
+
 
 
 # TODOO
