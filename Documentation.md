@@ -3,6 +3,13 @@
 - npm install
 - npm start
 
+# Concept
+This framework simplifies the task of connecting dynamic datasets, HTML templates and CSS frameworks with less syntax. It's goal is to use less attributes in components and to avoid "attribute driven programming" as much as possible. The framework relies heavily on reflection and has the system make "common sense decision" for common features like infinite scrolling,natural sorting and flex layout. It can also be used with popular templating system (like html5up) where you can effortless build responsive pages as well as mixing and matching with various CSS frameworks without conflicts. The framework also offers smooth integration with Google sheets where you can store datasets to be used in your application.
+
+# Speed
+The DooHTML rendering engine is blazingly fast and because of it speed, it rather "destroy and rebuilds" subsets of any reactive data set. The subsets can individually be controlled by a page_size attribute, which defaults to 100 items. This design pattern makes the DOM less "chatty", and requires far less mutation observers. Rendering 100 items generally takes less the 5ms. 
+[Example TodoMVC Benchmark (Beta)](https://doo-benchmark.netlify.app)
+
 # Getting Started
 - Hello World
 [CodePen](https://codepen.io/hman61/pen/VwwJQrG)
@@ -55,15 +62,15 @@ These methods are optional and are not required to be implemented in your compon
     )
 
 
-# &lt;doo-ui /&gt; - built in web component
-- doo-ui is a generic web component that can be effectively used in conjunction with generic doodad templates without having to define custom doo-* components.
+# &lt;doo-html /&gt; - built in web component
+- doo-html is a generic web component that can be effectively used in conjunction with generic doodad templates without having to define custom doo-* components.
 
 ### doo-bind - data element
 * The doo-bind element is used to declare global data sets for your application.
 * All components that bind to the name will automatically be reactive and refresh when the data changes.
 
 ### doodads - generic templates
-* The doo.ui framework ships with several generic template.
+* The DooHTML framework ships with several generic template.
   * bar
   * circle
   * grid
@@ -75,15 +82,15 @@ These methods are optional and are not required to be implemented in your compon
         <data name="cars" data-fetch="http://myjson.com/cars.json" />
         <data name="sample" data-fetch="http://myjson.com/cars.json" />
     </doo-bind>
-    <doo-ui
+    <doo-html
         bind="cars"
         template="/doodads/grid/grid.html"
         data-map="Make|Model|Category"
         flex="1|1|1"
-    </doo-ui>
+    </doo-html>
 
 # doo-* component attributes
-#### required attributes (if used with the generic doo-ui )
+#### required attributes (if used with the generic doo-html )
 * **bind**="myDataSetName"
     * references to a named dataset
         * declared by components data object    
@@ -130,13 +137,13 @@ The Doo class has several static built in function that can be executed during r
 * avg(fieldName) //coming soon
 
 Internally when used in a template, the render passes a DataItem Object to the static function, only a few of the built in computed functions require parameters:
-* item
+* item (array item)
 * i (index)
 * array reference
 * [arg1,arg2,arg3] optional
  
 
-Completed list of all computed functions and an interactive sample is coming soon ...
+A Completed list of all built in computed functions and an interactive sample is coming soon ...
 
 #### User Defined Computed Functions
 You can implement your own methods in our defined component class.
@@ -171,9 +178,9 @@ Computed functions need to be declared static.
     ) 
 
 # Template Pre-Processing
-Attributes declared in a component tag or in the doo-ui component can be injected to in the template prior to rendering by simply using the **${myProp}** syntax anywhere in the template.
+Attributes declared in a component tag or in the doo-html component can be injected to in the template prior to rendering by simply using the **${myProp}** syntax anywhere in the template.
 
-Reserved Attribute:
+Reserved Attributes:
 * template 
 * data-src
 * data-map
@@ -189,7 +196,7 @@ Reserved Attribute:
                  href="#">{{ label }}</a>
             </li>
         </ul>
-        <doo-ui
+        <doo-html
             class="p-2 bg-gray-400"
             link="styles.css" 
             bind="cars"
@@ -197,7 +204,7 @@ Reserved Attribute:
             rounded="rounded-full"
             bg="bg-pink-500"
             text="text-white"
-    ></doo-ui>
+    ></doo-html>
 
 # Generic Grid Doodad 
 #### Flex shorthand
@@ -209,26 +216,26 @@ To control column sizes in grid templates, in this example the 2nd and 3d column
  * The 4th column is using Body Style as it's label instead of the field name. 
 
 #### example: 
-    <doo-ui
+    <doo-html
         class="mt-1 p-4 rounded justify-evenly flex"
         link="styles.css"
         bind="cars" 
         template="/doodads/grid/grid.html"
         data-map="Year|Make|Model|Category:Body Style|Price"
         flex=":1:|3|3|:2|4"
-    ></doo-ui>
+    ></doo-html>
 #### Doo.reflect 
 You can use reflection to produce the data-map, which will display all root level properties from the bound json dataset.
 
 #### example:
-		<doo-ui
+		<doo-html
 			class="mt-1 p-4 rounded justify-evenly flex"
 			link="styles.css"
 			bind="cars" 
 			template="/doodads/grid/grid.html"
 			data-map="Year|Make|Model|Category:Body Style"
 			flex=":2:|3|3|4"
-		></doo-ui>
+		></doo-html>
 
 
 # TODOO
