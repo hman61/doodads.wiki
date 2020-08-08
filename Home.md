@@ -1,5 +1,5 @@
-## Doo.ui.org - [Doo-cumentation](Documentation)
-- High Performant WebComponent based UI Framework
+## DooHML.com - [Doocumentation](Documentation)
+- Web Component based UI Framework
 
 ### Doodads
 - **doodad** (plural doodads) [Definition](https://en.wiktionary.org/wiki/doodad)
