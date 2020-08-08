@@ -208,7 +208,7 @@ Reserved Attributes:
 
 # Generic Grid Doodad 
 #### Flex shorthand
-To control column sizes in grid templates, in this example the 2nd and 3d column grows 3 times faster and the 4th column grows 4 times faster. The 1st column is centered using alignment shorthand, and the 4th column is right justified  
+To control column sizes in grid templates, in this example the 2nd and 3d column grows 3 times faster and the 5th column grows 4 times faster. The 1st column is centered using alignment shorthand, and the 4th column is right justified  
 * flex=":1:|3|3|:2|4"
  
 #### Column label override
