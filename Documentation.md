@@ -1,3 +1,22 @@
+# DooHTML - Major Refactor - March 2023
+We are currently going through a major refactor of DooHTML. 
+As soon as we release the first beta to npm, this documentation Wiki will be updated accordingly. The initial refactored version is currently being tested on the JS benchmark site and is showing promising performance metrics.
+> https://krausest.github.io/js-framework-benchmark/current.html
+- NOTE: DooHTML is planning to primarily become a high performing Web Component rendering library (not a JS framework) that can be leveraged in the major JavaScript frameworks (like React, Vue.js and Angular)
+
+# Open Source Opportunities
+We are currently looking for individuals that have interest in becoming a contributor that have some of the following skill sets:
+- Understanding the value of "Less is More", leveraging "AI" to keep the source code to a minimum by leveraging reflection and other building blocks that are able to make good reliable "AI" decision within the DooHTML library/framework.
+- Unit test authors that can think beyond what the established Unit test frameworks are offering
+- E2E test authors, preferable Cypress.io, but anything better than Cypress would be great as well
+- Interest in "Data First Web Components" - where the data decides what component and template to use, not the developer or content author.
+
+If you are interested, send me an email to henrik@doohtml.com
+ 
+
+  
+
+
 # Install
 - git clone https://github.com/hman61/doodads.git
 - npm install
