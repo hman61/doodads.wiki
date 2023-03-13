@@ -7,6 +7,7 @@ As soon as we release the first beta to npm, this documentation Wiki will be upd
 # Open Source Opportunities
 We are currently looking for individuals that have interest in becoming a contributor that have some of the following skill sets:
 - Understanding the value of "Less is More", leveraging "AI" to keep the source code to a minimum by leveraging reflection and other building blocks that are able to make good reliable "AI" decision within the DooHTML library/framework.
+- CSS experts that understands the value of minimal CSS and has the understanding that when used correctly a lot of the layout "heavy lifting" can be managed by correctly structured HTML. Preferable experienced using milligram.css. We are looking for developers that can make tiny elegant theme based additions to the [milligram.io](https://milligram.io/). We are planning to name them something like nanoo.css or picoo.css   
 - Unit test authors that can think beyond what the established Unit test frameworks are offering
 - E2E test authors, preferable Cypress.io, but anything better than Cypress would be great as well
 - Interest in "Data First Web Components" - where the data decides what component and template to use, not the developer or content author.
